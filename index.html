@@ -22,7 +22,7 @@ label{border:1px solid var(--line);margin-top:6px;cursor:pointer}label:has(:chec
 <header hidden><b id="time">60:00</b><span id="count">০/৯০</span><button id="sub">জমা দাও</button></header>
 <main><section id="start"><div style="text-align:center;border-bottom:3px double var(--pen);padding-bottom:10px"><h1 style="margin-bottom:0;color:var(--pen)">জগন্নাথ বিশ্ববিদ্যালয় ভর্তি পরীক্ষা</h1><p style="margin:4px 0">HSC MCQ মডেল টেস্ট</p><p style="margin:4px 0"><b>Created by Mahmud SUST EEE</b></p></div>
 <p>৯০টি প্রশ্ন, সময় ১ ঘণ্টা, পূর্ণমান ৬৭.৫</p><p><b>প্রতিটি MCQ প্রশ্নের মান ০.৭৫। প্রতি ভুল উত্তরে ০.২৫ নম্বর কর্তন করা হবে।</b></p>
-<select id="sn"><option value="1">সেট ১</option><option value="2">সেট ২</option><option value="3">সেট ৩</option><option value="4">সেট ৪</option><option value="5">সেট ৫</option></select> <select id="lg"><option value="bn">বাংলা</option><option value="en">English (সেট ১ ও ৫)</option></select> <button id="go">পরীক্ষা শুরু করো</button></section><div id="res" aria-live="polite"></div><div id="paper"></div></main>
+<select id="sn"><option value="1">সেট ১</option><option value="2">সেট ২</option><option value="3">সেট ৩</option><option value="4">সেট ৪</option><option value="5">সেট ৫</option><option value="6">সরলরেখা (৩০টি)</option></select> <select id="lg"><option value="bn">বাংলা</option><option value="en">English (সেট ১, ৫ ও সরলরেখা)</option></select> <button id="go">পরীক্ষা শুরু করো</button></section><div id="res" aria-live="polite"></div><div id="paper"></div></main>
 <script>
 // প্রতি লাইন: প্রশ্ন|সঠিক|ভুল|ভুল|ভুল
 const P=`A⃗ = 2î+3ĵ−k̂ ও B⃗ = mî−2ĵ+4k̂ ভেক্টরদ্বয় লম্ব হলে m=?|5|3|−5|2
@@ -825,6 +825,94 @@ Projection of (2,3,6) on (1,2,2)
 Number of real solutions of sin x=x/10
 If log₂x+log₄x=3, x
 Integral of ln x from 1 to e`.split('\n')},D={"30°": "30°", "20 দিন": "20 days", "15 দিন": "15 days", "7.5 দিন": "7.5 days", "30 দিন": "30 days", "অর্ধেক": "Half", "দ্বিগুণ": "Double", "চারগুণ": "Four times", "অপরিবর্তিত": "Unchanged", "4 গুণ": "4 times", "2 গুণ": "2 times", "সমতলীয় বর্গাকার": "Square planar", "চতুস্তলকীয়": "Tetrahedral", "পিরামিডীয়": "Pyramidal", "সরলরৈখিক": "Linear", "2-বিউটানল": "2-Butanol", "1-বিউটানল": "1-Butanol", "2-প্রোপানল": "2-Propanol", "ইথানল": "Ethanol", "ইথান্যাল": "Ethanal", "মিথান্যাল": "Methanal", "প্রোপান্যাল": "Propanal", "প্রোপানোন": "Propanone", "মিথানল": "Methanol", "ফিনেট আয়নের অনুরণন": "Resonance in phenoxide", "হাইড্রোজেন বন্ধন": "Hydrogen bonding", "বেশি আণবিক ভর": "Higher molar mass", "অ্যালকাইল আবেশ": "Alkyl induction", "প্রাইমারি অ্যামিন": "Primary amine", "সেকেন্ডারি অ্যামিন": "Secondary amine", "টারশিয়ারি অ্যামিন": "Tertiary amine", "অ্যামাইড": "Amide", "ডাইমিথাইল ইথার": "Dimethyl ether", "ইথানয়িক এসিড": "Ethanoic acid", "শক্তির নিত্যতা": "Conservation of energy", "ভরের নিত্যতা": "Conservation of mass", "ভরক্রিয়া": "Mass action", "আধানের নিত্যতা": "Conservation of charge", "দ্বিগুণের বেশি": "More than double", "ঠিক দ্বিগুণ": "Exactly double", "দ্বিগুণের কম": "Less than double", "পীড়ন×বিকৃতি/2": "stress×strain/2", "পীড়ন×বিকৃতি": "stress×strain", "পীড়ন/বিকৃতি": "stress/strain", "2×পীড়ন×বিকৃতি": "2×stress×strain", "কাল্পনিক অক্ষ": "Imaginary axis", "বাস্তব অক্ষ": "Real axis", "একক বৃত্ত": "Unit circle", "y=x রেখা": "Line y=x", "x<2 বা x>3": "x<2 or x>3", "x>3 শুধু": "x>3 only", "সব বাস্তব x": "All real x", "রাদারফোর্ড": "Rutherford", "চ্যাডউইক": "Chadwick", "থমসন": "Thomson", "বোর": "Bohr", "পোলার সমযোজী": "Polar covalent", "অপোলার সমযোজী": "Non-polar covalent", "আয়নিক": "Ionic", "ধাতব": "Metallic", "সন্নিবেশ বন্ধন": "Coordinate bond", "ধাতব বন্ধন": "Metallic bond", "শুধু আয়নিক বন্ধন": "Only ionic bond", "দ্বিবন্ধন": "Double bond", "4°C-এ": "4°C", "0°C-এ": "0°C", "100°C-এ": "100°C", "25°C-এ": "25°C", "ডাল্টন": "Dalton", "বয়েল": "Boyle", "চার্লস": "Charles", "হেস": "Hess", "ব্যস্তানুপাতিক": "Inversely proportional", "সমানুপাতিক": "Directly proportional", "বর্গের সমানুপাতিক": "Proportional to its square", "সমান": "Equal", "ইলেকট্রন ত্যাগ": "Loss of electrons", "ইলেকট্রন গ্রহণ": "Gain of electrons", "হাইড্রোজেন গ্রহণ": "Gain of hydrogen", "প্রোটন গ্রহণ": "Gain of protons", "বাইকার্বনেট": "Bicarbonate", "অ্যাসিটেট": "Acetate", "সাইট্রেট": "Citrate", "বোরেট": "Borate", "ধনাত্মক": "Positive", "ঋণাত্মক": "Negative", "শূন্য": "Zero", "সর্বদা 1": "Always 1", "NaCl দ্রবণ": "NaCl solution", "চিনি দ্রবণ": "Sugar solution", "বেনজিন": "Benzene", "কেরোসিন": "Kerosene", "অ্যানোডে": "Anode", "ক্যাথোডে": "Cathode", "কোথাও না": "Nowhere", "লবণ সেতুতে": "Salt bridge", "বিউটানোন": "Butanone", "ইথানোন": "Ethanone", "Br₂ পানি": "Br₂ water", "লিটমাস": "Litmus", "মিথাইলবেনজিন": "Methylbenzene", "ইথাইলবেনজিন": "Ethylbenzene", "নাইট্রোবেনজিন": "Nitrobenzene", "ফেনল": "Phenol", "এস্টার": "Ester", "ইথার": "Ether", "অ্যালডিহাইড": "Aldehyde", "স্যাপোনিফিকেশন": "Saponification", "পলিমারকরণ": "Polymerisation", "গাঁজন": "Fermentation", "নাইট্রেশন": "Nitration", "ইথিন": "Ethene", "ইথাইন": "Ethyne", "প্রোপিন": "Propene", "ভিনাইল ক্লোরাইড": "Vinyl chloride"};
+const S6=['','',`(3,4) বিন্দুতে অক্ষদ্বয়ের মধ্যবর্তী খণ্ডিতাংশ সমদ্বিখণ্ডিত হয় এমন রেখা|4x+3y=24|3x+4y=25|4x+3y=12|3x+4y=24
+(1,2) দিয়ে যাওয়া রেখা প্রথম চতুর্ভাগে ন্যূনতম ক্ষেত্রফলের ত্রিভুজ গঠন করলে রেখাটি|2x+y=4|x+2y=5|x+y=3|3x+y=5
+x+y+1=0 রেখার সাপেক্ষে (1,2) এর প্রতিবিম্ব|(−3,−2)|(−2,−1)|(−1,0)|(3,2)
+(1,2) থেকে আলো x-অক্ষে প্রতিফলিত হয়ে (5,3) দিয়ে যায়; আপতন বিন্দু|(13/5,0)|(3,0)|(12/5,0)|(17/5,0)
+(k+1)x+(2k−1)y=k+2 রেখাগুলোর সাধারণ বিন্দু|(5/3,−1/3)|(1/3,5/3)|(1,1)|(−5/3,1/3)
+(−1,−1) দিয়ে যাওয়া রেখা থেকে (2,3) এর সর্বোচ্চ লম্ব দূরত্ব|5|7|√13|25
+3a+2b+4c=0 হলে ax+by+c=0 সর্বদা যে বিন্দুগামী|(3/4,1/2)|(3,2)|(1/2,3/4)|(4/3,2)
+|x|+|y|=4 দ্বারা আবদ্ধ ক্ষেত্রফল|32|16|64|8
+(0,0), (6,0), (2,4) ত্রিভুজের লম্বকেন্দ্র|(2,2)|(8/3,4/3)|(3,1)|(2,1)
+(0,0), (6,0), (2,4) ত্রিভুজের পরিকেন্দ্র|(3,1)|(2,2)|(3,2)|(8/3,4/3)
+(0,0), (4,0), (0,3) ত্রিভুজের অন্তঃকেন্দ্র|(1,1)|(4/3,1)|(2,3/2)|(1,2)
+x+y=3, 2x−y=3, kx+y=5 সমবিন্দু হলে k|2|1|3|−2
+x+y=0, 3x+y=4, x+ky=4 ত্রিভুজ গঠন না করলে k এর কয়টি মান?|3|1|2|0
+(1,2) থেকে 45° দিক বরাবর x+y=7 রেখার দূরত্ব|2√2|4|√2|3√2
+x−2y=3 এর সাথে 45° কোণকারী রেখার ঢালদ্বয়|3, −1/3|2, −1/2|1, −1|1/3, −3
+3x−4y+7=0 ও 12x+5y−2=0 এর মূলবিন্দুধারী কোণের সমদ্বিখণ্ডক|11x−3y+9=0|21x+77y−101=0|11x+3y−9=0|3x+11y−9=0
+5x+12y=7 ও 10x+24y+12=0 এর দূরত্ব|1|19/26|5/13|2
+x cosα+y sinα=p এর অক্ষ-খণ্ডিতাংশের মধ্যবিন্দুর সঞ্চারপথ|1/x²+1/y²=4/p²|x²+y²=p²|1/x²+1/y²=1/p²|x²+y²=4p²
+ছেদক a, b এর জন্য 1/a+1/b=1/2 হলে রেখা যে স্থির বিন্দুগামী|(2,2)|(1/2,1/2)|(1,1)|(4,4)
+(2,3) দিয়ে যাওয়া কয়টি রেখা অক্ষের সাথে 12 বর্গ একক ত্রিভুজ গঠন করে?|3|1|2|4
+y=x রেখায় 2x−y+3=0 এর প্রতিবিম্ব|x−2y−3=0|x−2y+3=0|2x+y+3=0|x+2y−3=0
+x+y=4 এর যে বিন্দুদ্বয় 4x+3y=10 থেকে 1 একক দূরে|(3,1), (−7,11)|(1,3), (3,1)|(−3,7), (7,−3)|(2,2), (−7,11)
+(3,30°) ও (4,120°) পোলার বিন্দুর দূরত্ব|5|7|1|√37
+r cos(θ−60°)=5 রেখার ঢাল|−1/√3|√3|−√3|1/√3
+2x+3y=12 রেখা (1,1) ও (6,5) এর সংযোগরেখাকে যে অনুপাতে ভাগ করে|7:15|15:7|7:8|1:2
+3x+4y=10 হলে x²+y² এর ন্যূনতম মান|4|2|10|100
+A(1,3), B(5,2), P x-অক্ষে; PA+PB এর ন্যূনতম মান|√41|√17|5|7
+A(0,4), B(3,1); x-অক্ষের কোন P-তে ∣PA−PB∣ সর্বোচ্চ?|(4,0)|(3,0)|(2,0)|(0,0)
+y=mx, y=mx+1, y=nx, y=nx+1 দ্বারা গঠিত সামান্তরিকের ক্ষেত্রফল|1/∣m−n∣|∣m−n∣|2/∣m−n∣|1/∣m+n∣
+A(1,2); A-গামী দুই বাহুর মধ্যবিন্দু (−1,1), (2,3) হলে ভরকেন্দ্র|(1/3,2)|(1,2)|(2/3,2)|(1/2,2)`];EN[6]=`Line whose intercept portion is bisected at (3,4)
+Line through (1,2) cutting the least-area triangle in the first quadrant
+Image of (1,2) in x+y+1=0
+Light from (1,2) reflects off the x-axis through (5,3): point of incidence
+Common point of the lines (k+1)x+(2k−1)y=k+2
+Greatest distance from (2,3) to a line through (−1,−1)
+If 3a+2b+4c=0, ax+by+c=0 always passes through
+Area enclosed by |x|+|y|=4
+Orthocentre of (0,0), (6,0), (2,4)
+Circumcentre of (0,0), (6,0), (2,4)
+Incentre of (0,0), (4,0), (0,3)
+k if x+y=3, 2x−y=3, kx+y=5 are concurrent
+Number of k for which x+y=0, 3x+y=4, x+ky=4 form no triangle
+Distance from (1,2) to x+y=7 measured at 45°
+Slopes of lines at 45° to x−2y=3
+Bisector of the angle containing the origin: 3x−4y+7=0, 12x+5y−2=0
+Distance between 5x+12y=7 and 10x+24y+12=0
+Locus of the midpoint of the intercept of x cosα+y sinα=p
+Intercepts satisfy 1/a+1/b=1/2: fixed point of the line
+Number of lines through (2,3) forming a triangle of area 12 with the axes
+Image of 2x−y+3=0 in y=x
+Points on x+y=4 at unit distance from 4x+3y=10
+Distance between polar points (3,30°) and (4,120°)
+Slope of r cos(θ−60°)=5
+Ratio in which 2x+3y=12 divides the join of (1,1), (6,5)
+Minimum of x²+y² when 3x+4y=10
+A(1,3), B(5,2), P on x-axis: minimum PA+PB
+A(0,4), B(3,1): P on x-axis maximising ∣PA−PB∣
+Area of the parallelogram formed by y=mx, y=mx+1, y=nx, y=nx+1
+A(1,2); midpoints of sides through A are (−1,1), (2,3): centroid`.split('\n');EX[5]=`ছেদক 6 ও 8
+বিন্দুটি খণ্ডিতাংশের মধ্যবিন্দু
+লম্ব বরাবর দ্বিগুণ দূরত্ব
+(1,−2) ও (5,3) যোগ করো
+k-যুক্ত ও k-মুক্ত অংশ আলাদা করো
+দুই বিন্দুর দূরত্ব
+শর্তকে 4 দ্বারা ভাগ
+বর্গ, কর্ণ 8
+x=2 ও y=x
+লম্বসমদ্বিখণ্ডক x=3
+r=(3+4−5)/2
+ছেদবিন্দু (2,1)
+দুটি সমান্তরাল শর্ত ও একটি সমবিন্দু
+3+√2r=7
+tan কোণের সূত্র
+ধ্রুবক ধনাত্মক করে সমান ধরো
+দ্বিতীয়টিকে 2 দিয়ে ভাগ
+x=p/(2cosα)
+2/a+2/b=1
+ab=±24
+x ও y অদলবদল
+∣x+2∣=5
+কোণ পার্থক্য 90°
+x+√3y=10
+−L₁:L₂
+মূলবিন্দুর লম্ব দূরত্বের বর্গ
+B এর প্রতিবিম্ব নাও
+AB রেখার x-ছেদ
+ভূমি × উচ্চতা
+অন্য শীর্ষ (−3,0), (3,4)`.split('\n');
 const $=s=>document.querySelector(s),bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
 const OP=String.raw`(?:\([^()]*\)|[^\s+\-−=/÷(),<>±])+`,bare=x=>/^\([^()]*\)$/.test(x)?x.slice(1,-1):x;
 const mx=s=>s.replace(/\[\[([^\]]*)\],\[([^\]]*)\]\]/g,(m,a,b)=>`<span class="mx">${(a+','+b).split(',').map(v=>`<i>${v}</i>`).join('')}</span>`);
@@ -833,13 +921,13 @@ const vec=s=>s.replace(/([AB])\u20d7/g,'<span class="v">$1</span>').replace(/î|
 const fr=s=>vec(mx(fr0(s)));
 let Q=[],end,t,done,armed;
 $('#go').onclick=()=>{done=armed=false;$('#res').innerHTML='';$('#start').hidden=true;$('header').hidden=false;$('#sub').disabled=false;$('#sub').textContent='জমা দাও';$('#count').textContent='০/৯০';
-let h='';Q=[];[['পদার্থবিজ্ঞান',0],['রসায়ন',1],['উচ্চতর গণিত',2]].forEach(([s,j],k)=>{const d=[[P,C,M],S2,S3,S4,S5][$('#sn').value-1][j];h+=`<h2>${$('#lg').value==='en'&&EN[$('#sn').value]?['Physics','Chemistry','Higher Math'][j]:s}</h2>`;d.split('\n').forEach(line=>{
+let h='';Q=[];[['পদার্থবিজ্ঞান',0],['রসায়ন',1],['উচ্চতর গণিত',2]].forEach(([s,j],k)=>{const d=[[P,C,M],S2,S3,S4,S5,S6][$('#sn').value-1][j];if(d)h+=`<h2>${$('#lg').value==='en'&&EN[$('#sn').value]?['Physics','Chemistry','Higher Math'][j]:s}</h2>`;d.split('\n').filter(Boolean).forEach(line=>{
 const a=line.split('|'),p=[a.slice(0,-4).join('|'),...a.slice(-4)];
 const en=$('#lg').value==='en'&&EN[$('#sn').value];if(en)p[0]=en[Q.length];const i=Q.length,o=p.slice(1).map((v,j)=>[v,j]).sort(()=>Math.random()-.5);Q.push(k);
 h+=`<div class="q" id="q${i}"><b>${bn(i+1)}. ${fr(p[0])}</b>${o.map(([v,j])=>`<label><input type="radio" name="a${i}" value="${j}"><span>${fr(en&&D[v]||v)}</span></label>`).join('')}</div>`})});
-$('#paper').innerHTML=h;end=Date.now()+36e5;tick();t=setInterval(tick,500);scrollTo(0,0)};
+$('#paper').innerHTML=h;$('#count').textContent='০/'+bn(Q.length);end=Date.now()+36e5;tick();t=setInterval(tick,500);scrollTo(0,0)};
 function tick(){const s=Math.max(0,Math.ceil((end-Date.now())/1000));$('#time').textContent='⏱ '+bn(Math.floor(s/60))+':'+bn(String(s%60).padStart(2,'0'));if(!s)finish()}
-$('#paper').onchange=()=>{armed=false;$('#sub').textContent='জমা দাও';$('#count').textContent=bn(document.querySelectorAll('#paper :checked').length)+'/৯০'};
+$('#paper').onchange=()=>{armed=false;$('#sub').textContent='জমা দাও';$('#count').textContent=bn(document.querySelectorAll('#paper :checked').length)+'/'+bn(Q.length)};
 $('#sub').onclick=()=>{if(armed)finish();else{armed=true;$('#sub').textContent='নিশ্চিত? আবার চাপো'}};
 function finish(){if(done)return;done=true;clearInterval(t);$('#sub').disabled=true;
 const r=[0,1,2].map(()=>[0,0,0]);
@@ -847,6 +935,6 @@ Q.forEach((k,i)=>{const b=$('#q'+i),c=b.querySelector(':checked'),x=!c?2:c.value
 b.querySelectorAll('input').forEach(e=>{e.disabled=true;if(e.value=='0')e.parentNode.className='ok';else if(e.checked)e.parentNode.className='no'});
 b.classList.add('r'+x);b.insertAdjacentHTML('beforeend',`<div class="ans"><b>${['✅ তোমার উত্তর সঠিক','❌ তোমার উত্তর ভুল','⚪ তুমি উত্তর দাওনি'][x]}</b><br>সঠিক উত্তর: ${b.querySelector('input[value="0"]').nextElementSibling.innerHTML}${EX[$('#sn').value-1]?'<br>💡 '+fr(EX[$('#sn').value-1][i]):''}</div>`)});
 const sum=j=>r[0][j]+r[1][j]+r[2][j],sc=a=>bn((a[0]*.75-a[1]*.25).toFixed(2));
-$('#res').innerHTML=`<h1>স্কোর: ${sc([sum(0),sum(1)])} / ৬৭.৫</h1><p>✅ সঠিক: ${bn(sum(0))}<br>❌ ভুল: ${bn(sum(1))} (কর্তন ${bn((sum(1)*.25).toFixed(2))})<br>⚪ বাদ: ${bn(sum(2))}</p>${['পদার্থ','রসায়ন','গণিত'].map((n,k)=>`<p>${n}: ${sc(r[k])} (সঠিক ${bn(r[k][0])}, ভুল ${bn(r[k][1])})</p>`).join('')}<p>নিচে সঠিক উত্তর সবুজ দাগে দেখানো হয়েছে।</p><button onclick="start.hidden=false;res.innerHTML=paper.innerHTML='';document.querySelector('header').hidden=true">সেট বাছাই করে আবার দাও</button>`;scrollTo(0,0)}
+$('#res').innerHTML=`<h1>স্কোর: ${sc([sum(0),sum(1)])} / ${bn(Q.length*.75)}</h1><p>✅ সঠিক: ${bn(sum(0))}<br>❌ ভুল: ${bn(sum(1))} (কর্তন ${bn((sum(1)*.25).toFixed(2))})<br>⚪ বাদ: ${bn(sum(2))}</p>${['পদার্থ','রসায়ন','গণিত'].map((n,k)=>!Q.includes(k)?'':`<p>${n}: ${sc(r[k])} (সঠিক ${bn(r[k][0])}, ভুল ${bn(r[k][1])})</p>`).join('')}<p>নিচে সঠিক উত্তর সবুজ দাগে দেখানো হয়েছে।</p><button onclick="start.hidden=false;res.innerHTML=paper.innerHTML='';document.querySelector('header').hidden=true">সেট বাছাই করে আবার দাও</button>`;scrollTo(0,0)}
 
 </script></body></html>
