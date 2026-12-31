@@ -22,7 +22,7 @@ label{border:1px solid var(--line);margin-top:6px;cursor:pointer}label:has(:chec
 <header hidden><b id="time">60:00</b><span id="count">০/৯০</span><button id="sub">জমা দাও</button></header>
 <main><section id="start"><div style="text-align:center;border-bottom:3px double var(--pen);padding-bottom:10px"><h1 style="margin-bottom:0;color:var(--pen)">জগন্নাথ বিশ্ববিদ্যালয় ভর্তি পরীক্ষা</h1><p style="margin:4px 0">HSC MCQ মডেল টেস্ট</p><p style="margin:4px 0"><b>Created by Mahmud SUST EEE</b></p></div>
 <p>৯০টি প্রশ্ন, সময় ১ ঘণ্টা, পূর্ণমান ৬৭.৫</p><p><b>প্রতিটি MCQ প্রশ্নের মান ০.৭৫। প্রতি ভুল উত্তরে ০.২৫ নম্বর কর্তন করা হবে।</b></p>
-<select id="sn"><option value="1">সেট ১</option><option value="2">সেট ২</option><option value="3">সেট ৩</option><option value="4">সেট ৪</option><option value="5">সেট ৫</option></select> <button id="go">পরীক্ষা শুরু করো</button></section><div id="res" aria-live="polite"></div><div id="paper"></div></main>
+<select id="sn"><option value="1">সেট ১</option><option value="2">সেট ২</option><option value="3">সেট ৩</option><option value="4">সেট ৪</option><option value="5">সেট ৫</option></select> <select id="lg"><option value="bn">বাংলা</option><option value="en">English (সেট ১ ও ৫)</option></select> <button id="go">পরীক্ষা শুরু করো</button></section><div id="res" aria-live="polite"></div><div id="paper"></div></main>
 <script>
 // প্রতি লাইন: প্রশ্ন|সঠিক|ভুল|ভুল|ভুল
 const P=`A⃗ = 2î+3ĵ−k̂ ও B⃗ = mî−2ĵ+4k̂ ভেক্টরদ্বয় লম্ব হলে m=?|5|3|−5|2
@@ -646,6 +646,185 @@ x=at², y=2at হলে dy/dx|1/t|t|2t|1/2t²
 sin x=x/10 সমীকরণের বাস্তব সমাধান সংখ্যা|7|3|5|9
 log₂x+log₄x=3 হলে x|4|2|8|16
 1 থেকে e সীমায় ln x এর যোগজ|1|e|e−1|0`];
+const EN={1:`For which m are A⃗ = 2î+3ĵ−k̂ and B⃗ = mî−2ĵ+4k̂ perpendicular?
+Launch angle when range equals maximum height
+Momentum rises 20%; kinetic energy rises by
+g at height R above Earth
+Pendulum length rises 44%; period rises by
+Acceleration of a sliding body on a 30° incline, μ=1/√3
+Rotational fraction of total KE of a rolling solid sphere
+8 equal drops merge: final to initial surface energy
+A spring of constant k is halved; constant of each half
+From 27°C, rms speed doubles at
+Monatomic gas compressed adiabatically to 1/8 volume: temperature
+Carnot efficiency 40%, sink 300 K: source
+Charge q at a cube’s center: flux through one face
+Battery removed, dielectric K=2 inserted: capacitor energy
+Wire stretched to double length: resistance
+EMF 12 V, r=1Ω, R=5Ω: terminal voltage
+Coil radius halved, current doubled: central B
+Energy in an inductor, L=2 H, I=3 A
+Power factor of LCR circuit at resonance
+Double slit in water (μ=4/3): fringe width β becomes
+Brewster angle for μ=√3
+Object 30 cm from a convex lens, f=20 cm: image distance
+Photon 5 eV, work function 2 eV: stopping potential
+de Broglie wavelength of an electron through 100 V
+Half-life 10 days: time for 75% decay
+1 s on a clock moving at 0.6c, seen at rest
+Planet mass doubled, radius halved: escape velocity v becomes
+Displacement in SHM where KE = PE
+Beats per second from 256 Hz and 260 Hz forks
+β of a transistor with α=0.98
+Number of orbitals in n=4, l=3
+Electron configuration of Cr (24)
+Radial nodes in a 3p orbital
+Shape of XeF₄
+Which has zero dipole moment?
+Bond order of O₂⁺
+pH of 0.01 M NaOH (25°C)
+AgCl Ksp=10⁻¹⁰: solubility in 0.1 M NaCl
+pKa=4.74: pH of buffer with equal acid and salt
+n in Kp=Kc(RT)ⁿ for N₂+3H₂⇌2NH₃
+First order, half-life 10 min: time for 87.5%
+Concentration doubled, rate 4 times: order
+Cu deposited by 2 A for 965 s (Cu=63.5)
+E°Zn=−0.76 V, E°Cu=+0.34 V: cell potential
+CO₂ at STP from 10 g CaCO₃
+Oxidation number of Cr in K₂Cr₂O₇
+Diffusion rate ratio of H₂ to O₂
+pH of 100 mL 0.1 M HCl + 100 mL 0.1 M NaOH
+Equivalent weight of KMnO₄ in acid
+Most reactive in SN1
+Which is optically active?
+Ozonolysis of 2-butene gives
+Which gives the Cannizzaro reaction?
+Which fails the iodoform test?
+Why is phenol more acidic than ethanol?
+The carbylamine test is given by
+Which is meta directing?
+Functional isomer of ethanol
+Hess’s law rests on which principle?
+Strongest acid
+If ω is a complex cube root of unity, (1−ω+ω²)(1+ω−ω²)
+3×3 matrix with |A|=2: |3A|
+[[x,2],[8,x]] is singular when x=
+Distance between 3x+4y=5 and 6x+8y=25
+Tangent to x²+y²=25 at (3,4)
+Arrangements of the letters of BANANA
+Committees of 3 from 5 men, 4 women with at least 2 women
+Term independent of x in (x+1/x)⁶
+lim(x→0) (1−cos2x)/x²
+d/dx (xˣ)
+Maximum of 3sin x+4cos x
+Integral of sin²x from 0 to π/2
+∫ x eˣ dx
+Area enclosed by y=x² and y=x
+x³−3x has its local maximum at
+α, β are roots of x²−5x+6=0: α²+β²
+Solution of |x−3|<2
+Value of (1+i)⁸
+Latus rectum length of x²/16+y²/9=1
+Eccentricity of x²/9−y²/16=1
+Directrix of x²=12y
+If sinθ+cosθ=√2, sin2θ
+tan⁻¹1+tan⁻¹2+tan⁻¹3
+General solution of cosθ=1/2
+Two equal forces P have resultant P: angle between them
+s=t³−6t²: acceleration is zero when
+u=20 m/s, α=30°, g=10: time of flight
+Probability of sum 7 with two dice
+Independent, P(A)=0.5, P(B)=0.4: P(A∪B)
+Mean of the first n natural numbers`.split('\n'),5:`Range is 4√3 times maximum height: launch angle
+Two projectiles of equal range have flight times t₁, t₂: range
+A freely falling body covers 9/25 of its height in the last second: fall time
+On a rough 45° incline, descent takes twice the smooth-incline time: μ
+A bullet loses half its speed in 3 cm of plank; further distance
+A bomb at rest splits in mass ratio 1:2: KE ratio
+Ball dropped from h (e=0.5): total path until rest
+Minimum bottom speed for a full vertical circle
+Height reached by a disc rolling up an incline at speed v
+Satellite total energy E: kinetic energy
+g is equal at depth d and small height h when
+Same mass, two springs k: period ratio series to parallel
+SHM speed at x=A/2 as a multiple of maximum speed
+Elastic energy per unit volume of a wire
+Bubbles r₁<r₂ join: radius of the common surface
+γ for 1 mol monatomic + 1 mol diatomic gas
+Carnot efficiency 1/6; lowering sink by 62 K gives 1/3. Source temperature
+Charge q at a cube corner: total flux through the cube
+2 μF charged to 100 V joined to uncharged 2 μF: energy lost
+12 Ω wire bent into a circle: resistance across a diameter
+Maximum external power from a cell E, r
+Radius ratio in B of a proton and alpha with equal KE
+Power factor of series circuit R=3 Ω, X=4 Ω
+Lens μ=1.5 has focal length f in air; in water (μ=4/3)
+A sheet of thickness t covers one slit: fringe shift
+Incident wavelength halved: maximum photoelectron KE
+Possible lines as H atom falls from n=4 to ground
+Half-lives 1 h and 2 h, equal atoms: remaining ratio after 4 h
+Source approaches a listener at 1/10 sound speed: apparent frequency
+Fundamental frequency ratio, closed to open pipe of equal length
+Who is credited with discovering the proton?
+Maximum electrons in an s orbital
+Number of orbitals in a d subshell
+Number of m values for l=1
+Which is a noble gas?
+Which is an alkali metal?
+Which is a halogen?
+Bond in HCl
+NH₄⁺ ion contains
+Water is densest at
+Law of partial pressures is due to
+Gas diffusion rate vs square root of density
+Oxidation is
+Which is a strong acid?
+Which is a weak base?
+Main buffer of blood
+Unit of reaction rate
+ΔH of an endothermic reaction
+Which is an electrolyte?
+In electrolysis, anions move to
+Formula of ethane
+Formula of ethyne
+IUPAC name of acetone
+Reagent for testing unsaturation
+Formula of benzene
+Toluene is
+Ethanoic acid and ethanol give
+Soap-making reaction
+Monomer of polythene
+Which is a greenhouse gas?
+(1−ω+ω²)⁵+(1+ω−ω²)⁵
+3×3 matrix A with determinant 4: determinant of adj A
+Roots of x²−px+q=0 differ by 1 when
+Arrangements of MISSISSIPPI with no two S adjacent
+Term independent of x in (x²−1/x)⁹
+lim(x→0) (x−sin x)/x³
+Integral of √sin x/(√sin x+√cos x) from 0 to π/2
+Area enclosed by y²=4x and y=x
+x^(1/x) is maximum when x=
+∫ eˣ(sin x+cos x) dx
+k if circle x²+y²−4x−6y+k=0 touches the x-axis
+c if y=2x+c touches y²=8x
+k if 3x+4y=k touches x²+y²=4
+If sinθ+cosθ=1/2, sin³θ+cos³θ
+tan15°+cot15°
+cos20° cos40° cos80°
+e of an ellipse whose focal distance equals its minor axis
+If z=(1+i)/(1−i), z²⁰²⁶
+Locus of |z−1|=|z+1|
+Two forces: max resultant 17 N, min 7 N. Resultant at right angles
+If f(x)=(x−1)/(x+1), f(f(x))
+Domain of ln(x²−5x+6)
+Infinite GP sum 3, sum of squares 3: common ratio
+If x=at², y=2at, dy/dx
+Probability of sum at least 10 with two dice
+3 red, 2 black, no replacement: both red
+Projection of (2,3,6) on (1,2,2)
+Number of real solutions of sin x=x/10
+If log₂x+log₄x=3, x
+Integral of ln x from 1 to e`.split('\n')},D={"30°": "30°", "20 দিন": "20 days", "15 দিন": "15 days", "7.5 দিন": "7.5 days", "30 দিন": "30 days", "অর্ধেক": "Half", "দ্বিগুণ": "Double", "চারগুণ": "Four times", "অপরিবর্তিত": "Unchanged", "4 গুণ": "4 times", "2 গুণ": "2 times", "সমতলীয় বর্গাকার": "Square planar", "চতুস্তলকীয়": "Tetrahedral", "পিরামিডীয়": "Pyramidal", "সরলরৈখিক": "Linear", "2-বিউটানল": "2-Butanol", "1-বিউটানল": "1-Butanol", "2-প্রোপানল": "2-Propanol", "ইথানল": "Ethanol", "ইথান্যাল": "Ethanal", "মিথান্যাল": "Methanal", "প্রোপান্যাল": "Propanal", "প্রোপানোন": "Propanone", "মিথানল": "Methanol", "ফিনেট আয়নের অনুরণন": "Resonance in phenoxide", "হাইড্রোজেন বন্ধন": "Hydrogen bonding", "বেশি আণবিক ভর": "Higher molar mass", "অ্যালকাইল আবেশ": "Alkyl induction", "প্রাইমারি অ্যামিন": "Primary amine", "সেকেন্ডারি অ্যামিন": "Secondary amine", "টারশিয়ারি অ্যামিন": "Tertiary amine", "অ্যামাইড": "Amide", "ডাইমিথাইল ইথার": "Dimethyl ether", "ইথানয়িক এসিড": "Ethanoic acid", "শক্তির নিত্যতা": "Conservation of energy", "ভরের নিত্যতা": "Conservation of mass", "ভরক্রিয়া": "Mass action", "আধানের নিত্যতা": "Conservation of charge", "দ্বিগুণের বেশি": "More than double", "ঠিক দ্বিগুণ": "Exactly double", "দ্বিগুণের কম": "Less than double", "পীড়ন×বিকৃতি/2": "stress×strain/2", "পীড়ন×বিকৃতি": "stress×strain", "পীড়ন/বিকৃতি": "stress/strain", "2×পীড়ন×বিকৃতি": "2×stress×strain", "কাল্পনিক অক্ষ": "Imaginary axis", "বাস্তব অক্ষ": "Real axis", "একক বৃত্ত": "Unit circle", "y=x রেখা": "Line y=x", "x<2 বা x>3": "x<2 or x>3", "x>3 শুধু": "x>3 only", "সব বাস্তব x": "All real x", "রাদারফোর্ড": "Rutherford", "চ্যাডউইক": "Chadwick", "থমসন": "Thomson", "বোর": "Bohr", "পোলার সমযোজী": "Polar covalent", "অপোলার সমযোজী": "Non-polar covalent", "আয়নিক": "Ionic", "ধাতব": "Metallic", "সন্নিবেশ বন্ধন": "Coordinate bond", "ধাতব বন্ধন": "Metallic bond", "শুধু আয়নিক বন্ধন": "Only ionic bond", "দ্বিবন্ধন": "Double bond", "4°C-এ": "4°C", "0°C-এ": "0°C", "100°C-এ": "100°C", "25°C-এ": "25°C", "ডাল্টন": "Dalton", "বয়েল": "Boyle", "চার্লস": "Charles", "হেস": "Hess", "ব্যস্তানুপাতিক": "Inversely proportional", "সমানুপাতিক": "Directly proportional", "বর্গের সমানুপাতিক": "Proportional to its square", "সমান": "Equal", "ইলেকট্রন ত্যাগ": "Loss of electrons", "ইলেকট্রন গ্রহণ": "Gain of electrons", "হাইড্রোজেন গ্রহণ": "Gain of hydrogen", "প্রোটন গ্রহণ": "Gain of protons", "বাইকার্বনেট": "Bicarbonate", "অ্যাসিটেট": "Acetate", "সাইট্রেট": "Citrate", "বোরেট": "Borate", "ধনাত্মক": "Positive", "ঋণাত্মক": "Negative", "শূন্য": "Zero", "সর্বদা 1": "Always 1", "NaCl দ্রবণ": "NaCl solution", "চিনি দ্রবণ": "Sugar solution", "বেনজিন": "Benzene", "কেরোসিন": "Kerosene", "অ্যানোডে": "Anode", "ক্যাথোডে": "Cathode", "কোথাও না": "Nowhere", "লবণ সেতুতে": "Salt bridge", "বিউটানোন": "Butanone", "ইথানোন": "Ethanone", "Br₂ পানি": "Br₂ water", "লিটমাস": "Litmus", "মিথাইলবেনজিন": "Methylbenzene", "ইথাইলবেনজিন": "Ethylbenzene", "নাইট্রোবেনজিন": "Nitrobenzene", "ফেনল": "Phenol", "এস্টার": "Ester", "ইথার": "Ether", "অ্যালডিহাইড": "Aldehyde", "স্যাপোনিফিকেশন": "Saponification", "পলিমারকরণ": "Polymerisation", "গাঁজন": "Fermentation", "নাইট্রেশন": "Nitration", "ইথিন": "Ethene", "ইথাইন": "Ethyne", "প্রোপিন": "Propene", "ভিনাইল ক্লোরাইড": "Vinyl chloride"};
 const $=s=>document.querySelector(s),bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
 const OP=String.raw`(?:\([^()]*\)|[^\s+\-−=/÷(),<>±])+`,bare=x=>/^\([^()]*\)$/.test(x)?x.slice(1,-1):x;
 const mx=s=>s.replace(/\[\[([^\]]*)\],\[([^\]]*)\]\]/g,(m,a,b)=>`<span class="mx">${(a+','+b).split(',').map(v=>`<i>${v}</i>`).join('')}</span>`);
@@ -654,10 +833,10 @@ const vec=s=>s.replace(/([AB])\u20d7/g,'<span class="v">$1</span>').replace(/î|
 const fr=s=>vec(mx(fr0(s)));
 let Q=[],end,t,done,armed;
 $('#go').onclick=()=>{done=armed=false;$('#res').innerHTML='';$('#start').hidden=true;$('header').hidden=false;$('#sub').disabled=false;$('#sub').textContent='জমা দাও';$('#count').textContent='০/৯০';
-let h='';Q=[];[['পদার্থবিজ্ঞান',0],['রসায়ন',1],['উচ্চতর গণিত',2]].forEach(([s,j],k)=>{const d=[[P,C,M],S2,S3,S4,S5][$('#sn').value-1][j];h+=`<h2>${s}</h2>`;d.split('\n').forEach(line=>{
+let h='';Q=[];[['পদার্থবিজ্ঞান',0],['রসায়ন',1],['উচ্চতর গণিত',2]].forEach(([s,j],k)=>{const d=[[P,C,M],S2,S3,S4,S5][$('#sn').value-1][j];h+=`<h2>${$('#lg').value==='en'&&EN[$('#sn').value]?['Physics','Chemistry','Higher Math'][j]:s}</h2>`;d.split('\n').forEach(line=>{
 const a=line.split('|'),p=[a.slice(0,-4).join('|'),...a.slice(-4)];
-const i=Q.length,o=p.slice(1).map((v,j)=>[v,j]).sort(()=>Math.random()-.5);Q.push(k);
-h+=`<div class="q" id="q${i}"><b>${bn(i+1)}. ${fr(p[0])}</b>${o.map(([v,j])=>`<label><input type="radio" name="a${i}" value="${j}"><span>${fr(v)}</span></label>`).join('')}</div>`})});
+const en=$('#lg').value==='en'&&EN[$('#sn').value];if(en)p[0]=en[Q.length];const i=Q.length,o=p.slice(1).map((v,j)=>[v,j]).sort(()=>Math.random()-.5);Q.push(k);
+h+=`<div class="q" id="q${i}"><b>${bn(i+1)}. ${fr(p[0])}</b>${o.map(([v,j])=>`<label><input type="radio" name="a${i}" value="${j}"><span>${fr(en&&D[v]||v)}</span></label>`).join('')}</div>`})});
 $('#paper').innerHTML=h;end=Date.now()+36e5;tick();t=setInterval(tick,500);scrollTo(0,0)};
 function tick(){const s=Math.max(0,Math.ceil((end-Date.now())/1000));$('#time').textContent='⏱ '+bn(Math.floor(s/60))+':'+bn(String(s%60).padStart(2,'0'));if(!s)finish()}
 $('#paper').onchange=()=>{armed=false;$('#sub').textContent='জমা দাও';$('#count').textContent=bn(document.querySelectorAll('#paper :checked').length)+'/৯০'};
